@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+npm-debug.log
+
+# generated folders
+/build
+
+# environment variables
+.env
+.env.*
+
+# git
+.git
+.gitignore
+Dockerfile

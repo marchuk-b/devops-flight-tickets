@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+npm-debug.log
+
+# generated folders
+/dist
+/tickets
+
+# environment variables
+.env
+.env.*
+
+# git
+.git
+.gitignore
+Dockerfile
