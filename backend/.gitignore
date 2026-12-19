@@ -1,6 +1,10 @@
-.env
-
+# dependencies
 node_modules/
+
+# generatated folders
+/dist
+/tickets
+
 package-lock.json
 
-/dist
+.env
